@@ -6,22 +6,15 @@ import { ThemeProvider } from "@/components/theme-provider"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata = {
-  title: "MSAL Öğrenci - Eğitim Hayatınızı Kolaylaştırın",
+  title: "MSAL Öğrenci - Eğitim hayatınızı kolaylaştırın",
   description:
-    "MSAL Öğrenci uygulaması ile ödevlerinizi takip edin, ders kitaplarının cevaplarına erişin ve okul hayatınızı düzenleyin.",
+    "Ders programınızı takip edin, ödevlerinizi yönetin ve okul hayatınızı düzenleyin. MSAL Öğrenci uygulaması ile her şey elinizin altında.",
+  themeColor: "#121112",
   icons: {
-    icon: [
-      {
-        url: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/rounded-in-photoretrica%20%284%29-u6Yox6ZWzjPyIcrgivt5FqpFEG15n3.png",
-      },
-    ],
-    apple: [
-      {
-        url: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/rounded-in-photoretrica%20%284%29-u6Yox6ZWzjPyIcrgivt5FqpFEG15n3.png",
-      },
-    ],
+    icon: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/rounded-in-photoretrica%20%284%29-u6Yox6ZWzjPyIcrgivt5FqpFEG15n3.png",
+    apple: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/rounded-in-photoretrica%20%284%29-u6Yox6ZWzjPyIcrgivt5FqpFEG15n3.png",
   },
-    generator: 'v0.app'
+  generator: "v0.app",
 }
 
 export default function RootLayout({
@@ -30,18 +23,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="tr" suppressHydrationWarning>
-      <head>
-        <link
-          rel="icon"
-          href="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/rounded-in-photoretrica%20%284%29-u6Yox6ZWzjPyIcrgivt5FqpFEG15n3.png"
-        />
-        <link
-          rel="apple-touch-icon"
-          href="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/rounded-in-photoretrica%20%284%29-u6Yox6ZWzjPyIcrgivt5FqpFEG15n3.png"
-        />
-        <script src="https://elevenlabs.io/convai-widget/index.js" async type="text/javascript"></script>
-      </head>
+    <html lang="tr" className="bg-background" suppressHydrationWarning>
       <body className={inter.className}>
         <ThemeProvider attribute="class" defaultTheme="light" enableSystem disableTransitionOnChange>
           {children}
